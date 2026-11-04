@@ -1,0 +1,122 @@
+[
+    {
+        "nombre": "Fallout 4 Anniversary",
+        "imagen": "img/fallout.jpg",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "175.57 MXN"
+    },
+
+    {
+        "nombre": "Indiana Jones",
+        "imagen": "img/indiana.jpg",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "195.89 MXN"
+    },
+
+    {
+        "nombre": "Final Fantasy VII Rebirth",
+        "imagen": "img/ff7.jpg",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "132.88 MXN"
+    },
+
+    {
+        "nombre": "Resident Evil Requiem",
+        "imagen": "img/resident.jpg",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "189.55 MXN"
+    },
+
+    {
+        "nombre": "Project Zomboid",
+        "imagen": "img/projectzomboid.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "150.66 MXN"
+    },
+
+    {
+        "nombre": "Minecraft: Java & Bedrock Edition",
+        "imagen": "img/minecraft.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "300.53 MXN"
+    },
+
+    {
+        "nombre": "Rust",
+        "imagen": "img/rust.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "163.61 MXN"
+    },
+
+    {
+        "nombre": "Grand Theft Auto V",
+        "imagen": "img/gta5.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "222.06 MXN",
+        "claseImagen": "portada"
+    },
+
+    {
+        "nombre": "Red Dead Redemption 2",
+        "imagen": "img/rdr2.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "330.55 MXN"
+    },
+
+    {
+        "nombre": "Among Us",
+        "imagen": "img/among.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "81.80 MXN"
+    },
+
+    {
+        "nombre": "Subnautica",
+        "imagen": "img/subnautica.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "17.18 USD"
+    },
+
+    {
+        "nombre": "R.E.P.O.",
+        "imagen": "img/repo.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "5.52 USD"
+    },
+
+    {
+        "nombre": "Plantas vs Zombies",
+        "imagen": "img/pvz.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "2.73 USD"
+    },
+
+    {
+        "nombre": "Hytale",
+        "imagen": "img/hytale.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "16.60 USD"
+    },
+
+    {
+        "nombre": "Fortnite",
+        "imagen": "img/fornite.png",
+        "plataforma": "PC",
+        "region": "GLOBAL",
+        "precioMXN": "Gratis"
+    }
+]

@@ -1,0 +1,15 @@
+
+services:
+  client_pwa:
+    image: utmart_pwa:v1
+    build:
+      context: .
+      dockerfile: ./dfPwa
+    container_name: articks_games_web
+    restart: always
+    volumes:
+      - ./mi_app/:/var/www/html/
+    ports:
+      - 8080:80
+    # env_file:
+    #   - miapp/.env
