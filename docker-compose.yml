@@ -1,15 +1,39 @@
-
 services:
-  client_pwa:
+  # ---------- Backend: API FastAPI ----------
+  api_fastapi:
+    build:
+      context: ./mi_api
+      dockerfile: Dockerfile
+    container_name: fastapi_backend
+    restart: always
+    extra_hosts:
+      # Permite al contenedor alcanzar MongoDB instalado en la máquina anfitriona
+      - "host.docker.internal:host-gateway"
+    volumes:
+      - ./mi_api:/app            # código montado: los cambios se reflejan sin reconstruir
+    ports:
+      - "8000:8000"              # API en http://localhost:8000 (docs en /docs)
+    environment:
+      - MONGO_URI=mongodb://host.docker.internal:27017
+      - DATABASE_NAME=pwa_database
+    networks:
+      - pwa_network
+
+  # ---------- Frontend: servidor web de la PWA ----------
+  cliente_pwa:
     image: utmart_pwa:v1
     build:
       context: .
       dockerfile: ./dfPwa
-    container_name: articks_games_web
+    container_name: web_pwa
     restart: always
     volumes:
-      - ./mi_app/:/var/www/html/
+      - ./mi_app/:/var/www/html/ # carpeta de la PWA servida en la raíz del sitio
     ports:
-      - 8080:80
-    # env_file:
-    #   - miapp/.env
+      - "8080:80"                # PWA en http://localhost:8080
+    networks:
+      - pwa_network
+
+networks:
+  pwa_network:
+    driver: bridge
